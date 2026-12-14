@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>cadprops-viewer</id>
+    <version>1.2.2</version>
+    <title>CADProps Viewer</title>
+    <authors>CADProps</authors>
+    <owners>CADProps</owners>
+    <projectUrl>https://www.cadprops.com/desktop/</projectUrl>
+    <packageSourceUrl>https://github.com/cadprops/chocolatey-package-cadprops-viewer</packageSourceUrl>
+    <iconUrl>https://www.cadprops.com/assets/social/cad-guest-workflow.png</iconUrl>
+    <licenseUrl>https://www.cadprops.com/terms/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://www.cadprops.com/desktop/</projectSourceUrl>
+    <docsUrl>https://www.cadprops.com/desktop/</docsUrl>
+    <bugTrackerUrl>https://www.cadprops.com/desktop/</bugTrackerUrl>
+    <tags>cad step iges stl dxf gcode solidworks catia nx creo inventor solidedge viewer 3d measurement</tags>
+    <summary>Offline Windows CAD viewer for SLDPRT, CATPart, NX, Creo, Inventor, Solid Edge, STEP, IGES, STL, DXF and G-code files.</summary>
+    <description>CADProps Viewer is an offline Windows 10/11 x64 CAD viewer that opens 30+ engineering formats without a CAD seat: SolidWorks SLDPRT/SLDASM, CATIA CATPart/CATProduct, Siemens NX PRT, Creo PRT, Inventor IPT/IAM, Solid Edge PAR/ASM, STEP AP203/AP214/AP242, IGES, STL, DXF and G-code. It measures B-Rep geometry in 13 modes, compares two revisions in 3D, unfolds sheet metal, backplots toolpaths, batch-exports CSV reports and writes STEP or IGES using the OCCT 7.9.3 kernel. The free tier covers STEP, IGES, STL, DXF and G-code; Pro adds native formats and export for $39 per year on two PCs with a 7-day trial.</description>
+    <releaseNotes>https://www.cadprops.com/desktop/</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
