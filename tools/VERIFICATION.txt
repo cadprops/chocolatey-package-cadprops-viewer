@@ -1,0 +1,14 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators and community
+in verifying that this package's contents are trustworthy.
+
+This package downloads the official installer from the vendor's own download host.
+
+Installer URL: https://downloads.cadprops.com/CADProps-Viewer-1.2.2-x64-Setup.exe
+Installer SHA256: bd2775ff7fb91c3c0320cf999af171b61e7e132473cdf115115e1277cab9c918
+Installer size: 78258464 bytes
+
+The same file is served by the official product page download button:
+https://www.cadprops.com/desktop/download/ (HTTP 302 to the URL above)
+
+Vendor: CADProps, https://www.cadprops.com/desktop/
